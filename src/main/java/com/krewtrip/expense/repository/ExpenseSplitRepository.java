@@ -8,7 +8,7 @@ import java.util.List;
 
 @Repository
 public interface ExpenseSplitRepository extends JpaRepository<ExpenseSplit,Long> {
-    List<ExpenseSplitRepository> findByExpenseId(Long expenseId);
-    List<ExpenseSplitRepository> findByUserId(Long userId);
-    List<ExpenseSplitRepository> findByExpenseTripIdAndUserId(Long tripId, Long userId);
+    List<ExpenseSplit> findByExpenseId(Long expenseId);
+    List<ExpenseSplit> findByUserId(Long userId);
+    List<ExpenseSplit> findByExpenseTripIdAndUserId(Long tripId, Long userId);
 }
